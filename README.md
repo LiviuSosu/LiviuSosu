@@ -1,5 +1,4 @@
 ### CareerTrack – GitHub Showcase
-https://www.youtube.com/watch?v=qGCngqpDBHc
 Welcome to my GitHub showcase of **CareerTrack** projects. This is my personal full-stack web portal application, structured to follow clean-code best practices. <br />
 <br />
 **Repositories (private, demo available on request):**
